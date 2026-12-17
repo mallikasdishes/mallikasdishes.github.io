@@ -2,7 +2,7 @@
 categories: 
   - Powders
 date: 2019-02-19
-featured_image: "http://www.mallikasdishes.com/images/default_picture.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/default_picture.jpg"
 recipe:
   title: "Spicy Kottimeera (Cilantro) Powder"
   excerpt: |-
