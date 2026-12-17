@@ -2,7 +2,7 @@
 categories:
    - Curries
 date: 2019-02-23
-featured_image: "http://www.mallikasdishes.com/images/eggplant_curry.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/eggplant_curry.jpg"
 recipe:
     title: "Eggplant Curry (Guttivankaya/Brinjal Curry)"
     excerpt: |-
