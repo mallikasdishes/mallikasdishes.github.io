@@ -2,7 +2,7 @@
 categories: 
   - Chutneys
 date: 2019-02-18
-featured_image: "http://www.mallikasdishes.com/images/raw_mangoes.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/raw_mangoes.jpg"
 recipe:
   title: "Raw Mango Chutney"
   excerpt: "Raw Mango Chutney is made of - you guessed it ** Raw Mangoes!** "
