@@ -2,7 +2,7 @@
 categories: 
   - Powders
 date: 2017-02-18
-featured_image: "http://www.mallikasdishes.com/images/kandi_powder.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/kandi_powder.jpg"
 recipe:
   title: "Kandi Podi (Toor Dal Powder)"
   excerpt: "Kandi Podi, also known as Kandi Powder, a very famous spice in South India. It is typically eaten with Rice and if you are creative, you can find many ways to eat this with. It is basically a spicy powder, made of different kinds of lentils and spices, and full of protein."
