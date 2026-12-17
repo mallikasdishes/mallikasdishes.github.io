@@ -2,7 +2,7 @@
 categories: 
   - Powders
 date: 2017-02-18
-featured_image: "http://www.mallikasdishes.com/images/curry_powder.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/curry_powder.jpg"
 recipe:
   title: "Curry Powder"
   excerpt: "Main ingredient in most of the South Indian Curries - A secret sauce of Indian mothers!"
