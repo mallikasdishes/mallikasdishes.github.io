@@ -2,7 +2,7 @@
 categories: 
   - Powders
 date: 2019-02-18
-featured_image: "http://www.mallikasdishes.com/images/sambar_powder.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/sambar_powder.jpg"
 recipe: 
   additional_comments: "Whenever you want to make Sambar, just use this powder!"
   cook_time: "20 minutes"
