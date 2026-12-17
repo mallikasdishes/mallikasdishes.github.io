@@ -2,7 +2,7 @@
 categories: 
   - Entrees
 date: 2017-01-05
-featured_image: "http://www.mallikasdishes.com/images/veg_biryani.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/veg_biryani.jpg"
 recipe: 
   title: "Vegetable Biryani"
   excerpt: Vegetable Biryani is a famous Indian dish, made of vegetables, whole lot of spices and Rice. There are many varieties and flavors of Biryani available, and almost every city in India has their own specialized Biryani. The following recipe is my version of a simple Vegetable Biryani. The Rice used in this dish is typically Basmati Rice. It is different from regular long grain rice available in stores, where it has a distinct flavor/fragrance to it when cooked.
