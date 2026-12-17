@@ -2,7 +2,7 @@
 categories: 
   - Chutneys
 date: 2019-02-18
-featured_image: "http://www.mallikasdishes.com/images/dondakayalu.jpg"
+featured_image: "https://mallikasdishes.kalavala.net/images/dondakayalu.jpg"
 recipe:
   title: "Dondakaya (Tindora, or Ivy Gourd) Chutney"
   excerpt: "Dondakaya (Tindora, or Ivy Gourd) is a vegetable from Gourd family that grows on a vine in a tropical weather."
